@@ -867,8 +867,10 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .article-text h2, .article-text .preview-heading { font-size: clamp(1.45rem, 3vw, 2.25rem); margin-bottom: 8px; }
 .article-text section + section { margin-top: clamp(24px, 5vw, 42px); }
 .article-text p { color: var(--muted); }
+.article-text section > p + p,
+.article-text section > ol + p { margin-top: 12px; }
 .page-actions, .article-links { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; margin-top: clamp(23px, 5vw, 43px); }
-.article-links a, .page-actions > a:not(.button) { color: var(--gold-bright); text-decoration: underline; text-underline-offset: .2em; }
+.article-text section a, .article-links a, .page-actions > a:not(.button) { color: var(--gold-bright); text-decoration: underline; text-underline-offset: .2em; }
 .article-links { padding-top: 14px; border-top: 1px solid var(--line); }
 .article-links a { min-height: 35px; }
 .info-contact-note { margin: 13px 0 20px; color: var(--muted); }
