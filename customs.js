@@ -111,26 +111,58 @@
   });
   $('print-result').addEventListener('click',()=>{if(lastResult)window.print();});
   async function json(url,timeout=9000){const c=new AbortController(),timer=setTimeout(()=>c.abort(),timeout);try{const r=await fetch(url,{signal:c.signal,cache:'no-cache',credentials:'omit'});if(!r.ok)throw new Error('HTTP '+r.status);return await r.json();}finally{clearTimeout(timer);}}
-  function fromProvider(api) {
-    const current=today(),apiDay=String(api.Date).slice(0,10),usePrevious=apiDay>current;
-    const date=String(usePrevious?api.PreviousDate:api.Date).slice(0,10);
-    if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||date>current||(Date.parse(current)-Date.parse(date)>14*86400000))throw new Error('Unusable rate date');
-    const next={date,source:'https://www.cbr-xml-daily.ru/daily_json.js',rates:{RUB:{value:'1',nominal:1,name:'Российский рубль'}}};
+  const publishedRatesUrl='https://raw.githubusercontent.com/SEOMAPS/Dom-avto/gh-pages/customs-currencies.json';
+  const mirrorRatesUrl='https://www.cbr-xml-daily.ru/daily_json.js';
+  function validRate({value,nominal}={}) {
+    return Number.isFinite(Number(value))&&Number(value)>0&&Number.isInteger(nominal)&&nominal>0;
+  }
+  function publishedRates(snapshot,day) {
+    return [snapshot?.upcoming,snapshot].filter(set=>set&&/^\d{4}-\d{2}-\d{2}$/.test(set.date)&&set.date<=day&&
+      ['USD','EUR','CNY','KRW','JPY','RUB'].every(code=>validRate(set.rates?.[code])));
+  }
+  function fromProvider(api,day) {
+    const date=String(api.Date).slice(0,10);
+    if(date!==day)throw new Error('Mirror does not have rates for today');
+    const next={date,source:mirrorRatesUrl,rates:{RUB:{value:'1',nominal:1,name:'Российский рубль'}}};
     for(const [code,v]of Object.entries(api.Valute||{})){
-      const value=usePrevious?v.Previous:v.Value;
-      if(!/^[A-Z]{3}$/.test(code)||!Number.isFinite(value)||value<=0||!Number.isInteger(v.Nominal)||v.Nominal<=0)continue;
-      next.rates[code]={value:String(value),nominal:v.Nominal,name:String(v.Name).slice(0,100)};
+      const value=v.Value;
+      if(/^[A-Z]{3}$/.test(code)&&validRate({value,nominal:v.Nominal})){
+        next.rates[code]={value:String(value),nominal:v.Nominal,name:String(v.Name).slice(0,100)};
+      }
     }
-    if(!next.rates.EUR||!next.rates.USD)throw new Error('Missing currencies');return next;
+    if(!publishedRates(next,day).length)throw new Error('Missing currencies');
+    return next;
+  }
+  async function loadRates(snapshot) {
+    const day=today(),bankSource='Банк России';
+    const isCurrent=set=>set.date===day||set.verifiedFor===day;
+    const bankRates=publishedRates(snapshot,day);
+    let current=bankRates.find(isCurrent);
+    if(current)return {rates:current,verified:true,source:bankSource};
+
+    const [feed,mirror]=await Promise.allSettled([
+      json(publishedRatesUrl+'?date='+day),
+      json(mirrorRatesUrl).then(api=>fromProvider(api,day))
+    ]);
+    if(feed.status==='fulfilled')bankRates.unshift(...publishedRates(feed.value,day));
+    current=bankRates.find(isCurrent);
+    if(current)return {rates:current,verified:true,source:bankSource};
+    if(mirror.status==='fulfilled')return {rates:mirror.value,verified:true,source:'Банк России через cbr-xml-daily.ru'};
+
+    const reserve=bankRates.sort((a,b)=>b.date.localeCompare(a.date))[0];
+    if(!reserve)throw new Error('No valid reserve rates');
+    return {rates:reserve,verified:false,source:bankSource};
   }
   async function init() {
     try{
-      [data,rates]=await Promise.all([json('customs-rates-2026.json'),json('customs-currencies.json')]);
-      populateCurrencies();sync();
-      try {rates=fromProvider(await json('https://www.cbr-xml-daily.ru/daily_json.js'));rateVerified=true;rateSource='ЦБ РФ через cbr-xml-daily.ru';}
-      catch {rateVerified=rates.date===today();rateSource='Резервный набор, полученный с сайта ЦБ РФ';}
+      const [ratesData,snapshot]=await Promise.all([json('customs-rates-2026.json'),json('customs-currencies.json').catch(()=>null)]);
+      data=ratesData;
+      const loaded=await loadRates(snapshot);
+      rates=loaded.rates;rateVerified=loaded.verified;rateSource=loaded.source;
       populateCurrencies();fillManualRates();
-      $('rate-status').textContent=(rateVerified?'Курсы на ':'Резервные курсы от ')+prettyDate(rates.date)+'. '+rateSource+(rateVerified?'.':'. Автоматически подтвердить актуальность не удалось.');
+      $('rate-status').textContent=rateVerified
+        ?'Курсы на '+prettyDate(today())+' · '+rateSource+(rates.date===today()?'.':' · действуют с '+prettyDate(rates.date)+'.')
+        :'Резервные курсы от '+prettyDate(rates.date)+'. Актуальность не подтверждена. Сверьте курсы с Банком России или введите их вручную.';
       sync();
       for(const source of data.sources){const li=document.createElement('li'),a=document.createElement('a');a.href=source.url;a.textContent=source.label;a.target='_blank';a.rel='noopener noreferrer';li.append(a);$('calc-sources-list').append(li);}
       ready=true;$('calc-submit').disabled=false;
