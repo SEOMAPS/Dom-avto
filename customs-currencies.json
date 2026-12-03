@@ -1,6 +1,7 @@
 {
-  "date": "2026-11-26",
-  "source": "https://www.cbr.ru/scripts/XML_daily.asp?date_req=26/11/2026",
+  "date": "2026-12-03",
+  "verifiedFor": "2026-12-03",
+  "source": "https://www.cbr.ru/currency_base/daily/?UniDbQuery.Posted=True&UniDbQuery.To=03.12.2026",
   "rates": {
     "RUB": {
       "value": "1",
@@ -8,274 +9,556 @@
       "name": "Российский рубль"
     },
     "AUD": {
-      "value": "54.2772",
+      "value": "55.0822",
       "nominal": 1,
       "name": "Австралийский доллар"
     },
     "AZN": {
-      "value": "48.4194",
+      "value": "48.8486",
       "nominal": 1,
       "name": "Азербайджанский манат"
     },
     "DZD": {
-      "value": "60.0767",
+      "value": "60.3522",
       "nominal": 100,
       "name": "Алжирских динаров"
     },
-    "GBP": {
-      "value": "107.9700",
-      "nominal": 1,
-      "name": "Фунт стерлингов"
-    },
     "AMD": {
-      "value": "22.8463",
+      "value": "23.0693",
       "nominal": 100,
       "name": "Армянских драмов"
     },
+    "THB": {
+      "value": "24.4308",
+      "nominal": 10,
+      "name": "Батов"
+    },
     "BHD": {
-      "value": "218.8703",
+      "value": "220.8103",
       "nominal": 1,
       "name": "Бахрейнский динар"
     },
     "BYN": {
-      "value": "27.3783",
+      "value": "27.4086",
       "nominal": 1,
       "name": "Белорусский рубль"
     },
     "BOB": {
-      "value": "69.5799",
+      "value": "69.4336",
       "nominal": 10,
       "name": "Боливиано"
     },
     "BRL": {
-      "value": "14.0538",
+      "value": "14.9135",
       "nominal": 1,
       "name": "Бразильский реал"
     },
-    "HUF": {
-      "value": "24.1140",
-      "nominal": 100,
-      "name": "Форинтов"
-    },
-    "VND": {
-      "value": "32.0546",
-      "nominal": 10000,
-      "name": "Донгов"
+    "KRW": {
+      "value": "62.6879",
+      "nominal": 1000,
+      "name": "Вон"
     },
     "HKD": {
-      "value": "10.5004",
+      "value": "10.5962",
       "nominal": 1,
       "name": "Гонконгский доллар"
     },
-    "GEL": {
-      "value": "31.7541",
-      "nominal": 1,
-      "name": "Лари"
+    "UAH": {
+      "value": "18.4059",
+      "nominal": 10,
+      "name": "Гривен"
     },
     "DKK": {
-      "value": "12.0732",
+      "value": "12.1191",
       "nominal": 1,
       "name": "Датская крона"
     },
     "AED": {
-      "value": "22.4133",
+      "value": "22.6120",
       "nominal": 1,
       "name": "Дирхам ОАЭ"
     },
     "USD": {
-      "value": "82.3130",
+      "value": "83.0426",
       "nominal": 1,
       "name": "Доллар США"
     },
+    "VND": {
+      "value": "32.3123",
+      "nominal": 10000,
+      "name": "Донгов"
+    },
     "EUR": {
-      "value": "90.2397",
+      "value": "90.5746",
       "nominal": 1,
       "name": "Евро"
     },
     "EGP": {
-      "value": "15.0491",
+      "value": "15.3744",
       "nominal": 10,
       "name": "Египетских фунтов"
     },
+    "PLN": {
+      "value": "20.3496",
+      "nominal": 1,
+      "name": "Злотый"
+    },
+    "JPY": {
+      "value": "51.6274",
+      "nominal": 100,
+      "name": "Иен"
+    },
     "INR": {
-      "value": "88.9971",
+      "value": "89.3586",
       "nominal": 100,
       "name": "Индийских рупий"
     },
-    "IDR": {
-      "value": "45.2170",
-      "nominal": 10000,
-      "name": "Рупий"
-    },
     "IRR": {
-      "value": "42.2775",
+      "value": "42.1440",
       "nominal": 1000000,
       "name": "Иранских риалов"
     },
-    "KZT": {
-      "value": "17.9613",
-      "nominal": 100,
-      "name": "Тенге"
-    },
     "CAD": {
-      "value": "57.5776",
+      "value": "58.2142",
       "nominal": 1,
       "name": "Канадский доллар"
     },
     "QAR": {
-      "value": "22.6135",
+      "value": "22.8139",
       "nominal": 1,
       "name": "Катарский риал"
     },
-    "KGS": {
-      "value": "94.1258",
-      "nominal": 100,
-      "name": "Сомов"
-    },
-    "CNY": {
-      "value": "12.3154",
-      "nominal": 1,
-      "name": "Юань"
-    },
     "CUP": {
-      "value": "34.2971",
+      "value": "34.6011",
       "nominal": 10,
       "name": "Кубинских песо"
     },
+    "MMK": {
+      "value": "39.5441",
+      "nominal": 1000,
+      "name": "Кьятов"
+    },
+    "GEL": {
+      "value": "32.0578",
+      "nominal": 1,
+      "name": "Лари"
+    },
     "MDL": {
-      "value": "44.8655",
+      "value": "45.0037",
       "nominal": 10,
       "name": "Молдавских леев"
     },
-    "MNT": {
-      "value": "22.8099",
-      "nominal": 1000,
-      "name": "Тугриков"
-    },
     "NGN": {
-      "value": "59.0428",
+      "value": "60.1518",
       "nominal": 1000,
       "name": "Найр"
     },
     "NZD": {
-      "value": "45.0869",
+      "value": "45.0215",
       "nominal": 1,
       "name": "Новозеландский доллар"
     },
+    "TMT": {
+      "value": "23.7265",
+      "nominal": 1,
+      "name": "Новый туркменский манат"
+    },
     "NOK": {
-      "value": "84.0615",
+      "value": "84.7572",
       "nominal": 10,
       "name": "Норвежских крон"
     },
     "OMR": {
-      "value": "214.0780",
+      "value": "215.9756",
       "nominal": 1,
       "name": "Оманский риал"
     },
-    "PLN": {
-      "value": "20.0930",
-      "nominal": 1,
-      "name": "Злотый"
-    },
-    "SAR": {
-      "value": "21.9501",
-      "nominal": 1,
-      "name": "Саудовский риял"
-    },
     "RON": {
-      "value": "16.8615",
+      "value": "16.8865",
       "nominal": 1,
       "name": "Румынский лей"
     },
+    "IDR": {
+      "value": "45.1515",
+      "nominal": 10000,
+      "name": "Рупий"
+    },
+    "ZAR": {
+      "value": "47.6801",
+      "nominal": 10,
+      "name": "Рэндов"
+    },
+    "SAR": {
+      "value": "22.1447",
+      "nominal": 1,
+      "name": "Саудовский риял"
+    },
     "XDR": {
-      "value": "110.5480",
+      "value": "111.3701",
       "nominal": 1,
       "name": "СДР (специальные права заимствования)"
     },
+    "RSD": {
+      "value": "76.6688",
+      "nominal": 100,
+      "name": "Сербских динаров"
+    },
     "SGD": {
-      "value": "63.7789",
+      "value": "64.1751",
       "nominal": 1,
       "name": "Сингапурский доллар"
     },
+    "KGS": {
+      "value": "94.9601",
+      "nominal": 100,
+      "name": "Сомов"
+    },
     "TJS": {
-      "value": "88.9111",
+      "value": "89.3075",
       "nominal": 10,
       "name": "Сомони"
     },
-    "THB": {
-      "value": "24.1919",
-      "nominal": 10,
-      "name": "Батов"
-    },
     "BDT": {
-      "value": "65.9641",
+      "value": "66.3501",
       "nominal": 100,
       "name": "Так"
     },
+    "KZT": {
+      "value": "18.2279",
+      "nominal": 100,
+      "name": "Тенге"
+    },
+    "MNT": {
+      "value": "22.9939",
+      "nominal": 1000,
+      "name": "Тугриков"
+    },
     "TRY": {
-      "value": "16.2728",
+      "value": "16.3494",
       "nominal": 10,
       "name": "Турецких лир"
     },
-    "TMT": {
-      "value": "23.5180",
-      "nominal": 1,
-      "name": "Новый туркменский манат"
-    },
     "UZS": {
-      "value": "68.6483",
+      "value": "69.0766",
       "nominal": 10000,
       "name": "Узбекских сумов"
     },
-    "UAH": {
-      "value": "18.1490",
-      "nominal": 10,
-      "name": "Гривен"
+    "HUF": {
+      "value": "24.4545",
+      "nominal": 100,
+      "name": "Форинтов"
+    },
+    "GBP": {
+      "value": "108.1879",
+      "nominal": 1,
+      "name": "Фунт стерлингов"
     },
     "CZK": {
-      "value": "36.9465",
+      "value": "37.1888",
       "nominal": 10,
       "name": "Чешских крон"
     },
     "SEK": {
-      "value": "80.4204",
+      "value": "80.8990",
       "nominal": 10,
       "name": "Шведских крон"
     },
     "CHF": {
-      "value": "98.6257",
+      "value": "97.8007",
       "nominal": 1,
       "name": "Швейцарский франк"
     },
     "ETB": {
-      "value": "50.9798",
+      "value": "51.4897",
       "nominal": 100,
       "name": "Эфиопских быров"
     },
-    "RSD": {
-      "value": "76.5563",
-      "nominal": 100,
-      "name": "Сербских динаров"
-    },
-    "ZAR": {
-      "value": "46.8081",
-      "nominal": 10,
-      "name": "Рэндов"
-    },
-    "KRW": {
-      "value": "61.2630",
-      "nominal": 1000,
-      "name": "Вон"
-    },
-    "JPY": {
-      "value": "51.6587",
-      "nominal": 100,
-      "name": "Иен"
-    },
-    "MMK": {
-      "value": "39.1967",
-      "nominal": 1000,
-      "name": "Кьятов"
+    "CNY": {
+      "value": "12.4308",
+      "nominal": 1,
+      "name": "Юань"
+    }
+  },
+  "upcoming": {
+    "date": "2026-12-04",
+    "verifiedFor": "2026-12-04",
+    "source": "https://www.cbr.ru/currency_base/daily/?UniDbQuery.Posted=True&UniDbQuery.To=04.12.2026",
+    "rates": {
+      "RUB": {
+        "value": "1",
+        "nominal": 1,
+        "name": "Российский рубль"
+      },
+      "AUD": {
+        "value": "54.8388",
+        "nominal": 1,
+        "name": "Австралийский доллар"
+      },
+      "AZN": {
+        "value": "48.7282",
+        "nominal": 1,
+        "name": "Азербайджанский манат"
+      },
+      "DZD": {
+        "value": "60.0164",
+        "nominal": 100,
+        "name": "Алжирских динаров"
+      },
+      "AMD": {
+        "value": "23.0086",
+        "nominal": 100,
+        "name": "Армянских драмов"
+      },
+      "THB": {
+        "value": "24.3835",
+        "nominal": 10,
+        "name": "Батов"
+      },
+      "BHD": {
+        "value": "220.2662",
+        "nominal": 1,
+        "name": "Бахрейнский динар"
+      },
+      "BYN": {
+        "value": "27.3131",
+        "nominal": 1,
+        "name": "Белорусский рубль"
+      },
+      "BOB": {
+        "value": "68.8595",
+        "nominal": 10,
+        "name": "Боливиано"
+      },
+      "BRL": {
+        "value": "14.8166",
+        "nominal": 1,
+        "name": "Бразильский реал"
+      },
+      "KRW": {
+        "value": "62.4674",
+        "nominal": 1000,
+        "name": "Вон"
+      },
+      "HKD": {
+        "value": "10.5728",
+        "nominal": 1,
+        "name": "Гонконгский доллар"
+      },
+      "UAH": {
+        "value": "18.3214",
+        "nominal": 10,
+        "name": "Гривен"
+      },
+      "DKK": {
+        "value": "12.0332",
+        "nominal": 1,
+        "name": "Датская крона"
+      },
+      "AED": {
+        "value": "22.5563",
+        "nominal": 1,
+        "name": "Дирхам ОАЭ"
+      },
+      "USD": {
+        "value": "82.8380",
+        "nominal": 1,
+        "name": "Доллар США"
+      },
+      "VND": {
+        "value": "32.2327",
+        "nominal": 10000,
+        "name": "Донгов"
+      },
+      "EUR": {
+        "value": "89.9289",
+        "nominal": 1,
+        "name": "Евро"
+      },
+      "EGP": {
+        "value": "15.3627",
+        "nominal": 10,
+        "name": "Египетских фунтов"
+      },
+      "PLN": {
+        "value": "20.2034",
+        "nominal": 1,
+        "name": "Злотый"
+      },
+      "JPY": {
+        "value": "51.5162",
+        "nominal": 100,
+        "name": "Иен"
+      },
+      "INR": {
+        "value": "89.2027",
+        "nominal": 100,
+        "name": "Индийских рупий"
+      },
+      "IRR": {
+        "value": "41.9562",
+        "nominal": 1000000,
+        "name": "Иранских риалов"
+      },
+      "CAD": {
+        "value": "58.1932",
+        "nominal": 1,
+        "name": "Канадский доллар"
+      },
+      "QAR": {
+        "value": "22.7577",
+        "nominal": 1,
+        "name": "Катарский риал"
+      },
+      "CUP": {
+        "value": "34.5158",
+        "nominal": 10,
+        "name": "Кубинских песо"
+      },
+      "MMK": {
+        "value": "39.4467",
+        "nominal": 1000,
+        "name": "Кьятов"
+      },
+      "GEL": {
+        "value": "31.9776",
+        "nominal": 1,
+        "name": "Лари"
+      },
+      "MDL": {
+        "value": "44.7108",
+        "nominal": 10,
+        "name": "Молдавских леев"
+      },
+      "NGN": {
+        "value": "59.9389",
+        "nominal": 1000,
+        "name": "Найр"
+      },
+      "NZD": {
+        "value": "44.9106",
+        "nominal": 1,
+        "name": "Новозеландский доллар"
+      },
+      "TMT": {
+        "value": "23.6680",
+        "nominal": 1,
+        "name": "Новый туркменский манат"
+      },
+      "NOK": {
+        "value": "84.1713",
+        "nominal": 10,
+        "name": "Норвежских крон"
+      },
+      "OMR": {
+        "value": "215.4434",
+        "nominal": 1,
+        "name": "Оманский риал"
+      },
+      "RON": {
+        "value": "16.7936",
+        "nominal": 1,
+        "name": "Румынский лей"
+      },
+      "IDR": {
+        "value": "45.0133",
+        "nominal": 10000,
+        "name": "Рупий"
+      },
+      "ZAR": {
+        "value": "47.5919",
+        "nominal": 10,
+        "name": "Рэндов"
+      },
+      "SAR": {
+        "value": "22.0901",
+        "nominal": 1,
+        "name": "Саудовский риял"
+      },
+      "XDR": {
+        "value": "110.8455",
+        "nominal": 1,
+        "name": "СДР (специальные права заимствования)"
+      },
+      "RSD": {
+        "value": "76.1863",
+        "nominal": 100,
+        "name": "Сербских динаров"
+      },
+      "SGD": {
+        "value": "63.9626",
+        "nominal": 1,
+        "name": "Сингапурский доллар"
+      },
+      "KGS": {
+        "value": "94.7266",
+        "nominal": 100,
+        "name": "Сомов"
+      },
+      "TJS": {
+        "value": "88.8115",
+        "nominal": 10,
+        "name": "Сомони"
+      },
+      "BDT": {
+        "value": "65.9029",
+        "nominal": 100,
+        "name": "Так"
+      },
+      "KZT": {
+        "value": "18.2266",
+        "nominal": 100,
+        "name": "Тенге"
+      },
+      "MNT": {
+        "value": "22.9239",
+        "nominal": 1000,
+        "name": "Тугриков"
+      },
+      "TRY": {
+        "value": "16.3024",
+        "nominal": 10,
+        "name": "Турецких лир"
+      },
+      "UZS": {
+        "value": "68.7682",
+        "nominal": 10000,
+        "name": "Узбекских сумов"
+      },
+      "HUF": {
+        "value": "24.3055",
+        "nominal": 100,
+        "name": "Форинтов"
+      },
+      "GBP": {
+        "value": "107.9048",
+        "nominal": 1,
+        "name": "Фунт стерлингов"
+      },
+      "CZK": {
+        "value": "36.9813",
+        "nominal": 10,
+        "name": "Чешских крон"
+      },
+      "SEK": {
+        "value": "80.0934",
+        "nominal": 10,
+        "name": "Шведских крон"
+      },
+      "CHF": {
+        "value": "97.6288",
+        "nominal": 1,
+        "name": "Швейцарский франк"
+      },
+      "ETB": {
+        "value": "51.3070",
+        "nominal": 100,
+        "name": "Эфиопских быров"
+      },
+      "CNY": {
+        "value": "12.4213",
+        "nominal": 1,
+        "name": "Юань"
+      }
     }
   }
 }
