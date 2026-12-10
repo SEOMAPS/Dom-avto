@@ -9,10 +9,9 @@
   <link rel="canonical" href="https://domavto56.ru/">
   <meta property="og:url" content="https://domavto56.ru/">
   <link rel="icon" type="image/png" sizes="96x96" href="assets/dom-icon.png">
-  <link rel="stylesheet" href="style.css?v=hero-glow1">
+  <link rel="stylesheet" href="style.css?v=hero-details1">
   <script src="navigation.js" defer></script>
   <script src="app.js" defer></script>
-  <script src="hero-glow.js" defer></script>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Дом Авто">
   <meta property="og:title" content="Авто из Китая | Дом Авто">
@@ -88,11 +87,11 @@
       <div class="hero-grid">
         <div class="hero-copy">
           <h1 id="main-title">Автомобили <em>из Китая и Кореи</em></h1>
-          <p class="hero-description">Примеры моделей из Китая, Южной Кореи, Японии и Кыргызстана. Что проверить до покупки и как оценить расходы на оформление и доставку.</p>
+          <p class="hero-description">Подбираем, проверяем и привозим автомобили из Китая, Южной Кореи, Японии и Кыргызстана. Напишите нам, и мы предложим варианты под ваш бюджет с расчётом стоимости под ключ.</p>
           <div class="hero-action">
             <a class="button button--gold" href="https://t.me/DomAvtoOrenburg">Написать нам</a>
           </div>
-          <div class="phone-directory">
+          <div class="phone-directory" id="hero-phones" tabindex="-1">
             <p class="phone-directory-title" id="hero-phone-title">Позвонить менеджеру</p>
             <ul class="phone-list" role="list" aria-labelledby="hero-phone-title">
               <li><a href="tel:+79991099086"><span>Куан</span> <span>+7 (999) 109-90-86</span></a></li>
@@ -104,9 +103,50 @@
         <figure class="hero-photo">
           <img src="assets/journey-01-office.webp" width="1672" height="941" alt="Автомобиль перед фасадом с вывеской «Дом Авто»" fetchpriority="high" decoding="async">
         </figure>
-        <canvas class="hero-glow" aria-hidden="true"></canvas>
       </div>
       <div class="container hero-details">
+        <ol class="hero-steps" role="list" aria-label="Этапы заказа">
+          <li class="hero-step">
+            <span class="hero-step-number" aria-hidden="true">1</span>
+            <div>
+              <strong>Фото и видео до выкупа</strong>
+              <p>Материалы осмотра помогают оценить кузов, салон и нужные функции.</p>
+            </div>
+          </li>
+          <li class="hero-step">
+            <span class="hero-step-number" aria-hidden="true">2</span>
+            <div>
+              <strong>Условия в договоре</strong>
+              <p>Что сверить в договоре до оплаты.</p>
+            </div>
+          </li>
+          <li class="hero-step">
+            <span class="hero-step-number" aria-hidden="true">3</span>
+            <div>
+              <strong>Доставка по России</strong>
+              <p>Что влияет на маршрут, сроки перевозки и место выдачи.</p>
+            </div>
+          </li>
+        </ol>
+        <div class="hero-experience">
+          <p class="hero-experience-title">На рынке уже <strong>5+ лет</strong></p>
+          <p class="hero-experience-copy">Просто представьте, вас от машины отделяет кнопка звонка.</p>
+          <a class="button button--line" href="#hero-phones">Выбрать номер</a>
+        </div>
+        <ul class="hero-benefits" role="list" aria-label="Преимущества для клиентов">
+          <li class="hero-benefit">
+            <span class="hero-benefit-check" aria-hidden="true">✓</span>
+            <strong>Этапы перевозки</strong>
+          </li>
+          <li class="hero-benefit">
+            <span class="hero-benefit-check" aria-hidden="true">✓</span>
+            <strong>Примеры расчётов</strong>
+          </li>
+          <li class="hero-benefit">
+            <span class="hero-benefit-check" aria-hidden="true">✓</span>
+            <strong>Проверка автомобиля</strong>
+          </li>
+        </ul>
         <figure class="hero-route">
           <!-- Country outlines: Natural Earth 1:110m and johan/world.geo.json, simplified for display. -->
           <svg class="hero-route-map" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 228" role="group" aria-labelledby="hero-route-title" aria-describedby="hero-route-description" focusable="true">
@@ -172,45 +212,6 @@
             </g>
           </svg>
         </figure>
-        <div class="hero-summary">
-          <ol class="hero-steps" role="list" aria-label="Этапы заказа">
-            <li class="hero-step">
-              <span class="hero-step-number" aria-hidden="true">1</span>
-              <div>
-                <strong>Фото и видео до выкупа</strong>
-                <p>Материалы осмотра помогают оценить кузов, салон и нужные функции.</p>
-              </div>
-            </li>
-            <li class="hero-step">
-              <span class="hero-step-number" aria-hidden="true">2</span>
-              <div>
-                <strong>Условия в договоре</strong>
-                <p>Что сверить в договоре до оплаты.</p>
-              </div>
-            </li>
-            <li class="hero-step">
-              <span class="hero-step-number" aria-hidden="true">3</span>
-              <div>
-                <strong>Доставка по России</strong>
-                <p>Что влияет на маршрут, сроки перевозки и место выдачи.</p>
-              </div>
-            </li>
-          </ol>
-          <ul class="hero-benefits" role="list" aria-label="Преимущества для клиентов">
-            <li class="hero-benefit">
-              <span class="hero-benefit-check" aria-hidden="true">✓</span>
-              <strong>Этапы перевозки</strong>
-            </li>
-            <li class="hero-benefit">
-              <span class="hero-benefit-check" aria-hidden="true">✓</span>
-              <strong>Примеры расчётов</strong>
-            </li>
-            <li class="hero-benefit">
-              <span class="hero-benefit-check" aria-hidden="true">✓</span>
-              <strong>Проверка автомобиля</strong>
-            </li>
-          </ul>
-        </div>
       </div>
     </section>
 
