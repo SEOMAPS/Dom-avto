@@ -1639,6 +1639,7 @@ html:has(.telegram-dialog[open]) { overflow: hidden; }
   .header-inner { grid-template-columns: auto minmax(0,1fr) auto; gap: 5px; }
   .header-quick { gap: 3px; }
   .site-header .brand--lockup { --brand-symbol-size: 48px; --brand-type-size: 100px; }
+  .site-header .brand-tagline { white-space: normal; }
 }
 @media (max-width: 780px), (max-width: 1024px) and (pointer: coarse) {
   .header-inner { grid-template-columns: minmax(0,1fr) auto; }
