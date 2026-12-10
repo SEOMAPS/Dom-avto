@@ -794,6 +794,10 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .phone-list a > :first-child { color: var(--muted); }
 .phone-list a > :last-child { font-weight: 750; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .phone-list a:is(:hover, :focus-visible) > :last-child { color: var(--gold-bright); }
+.hero .phone-directory { width: min(100%, 28rem); }
+.hero .phone-directory-title { font-size: .875rem; }
+.hero .phone-list a { min-height: 48px; font-size: clamp(.875rem, 1.08vw, 1rem); }
+.hero .phone-list a > :last-child { font-size: clamp(1rem, 1.4vw, 1.25rem); letter-spacing: .015em; }
 .branch-box a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: .2em; }
 .branch-box { padding: clamp(16px, 3vw, 30px); }
 .branch-box h3 { font-size: 1.65rem; margin-bottom: 12px; }
