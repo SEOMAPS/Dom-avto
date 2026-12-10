@@ -486,41 +486,57 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .hero-steps {
   grid-area: steps;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: clamp(9px, 1.4vw, 20px);
   padding: 0;
   list-style: none;
 }
 .hero-step {
   display: grid;
-  grid-template-columns: 1rem minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  justify-items: center;
   align-items: start;
-  column-gap: clamp(8px, 1.1vw, 16px);
+  gap: 9px;
   min-width: 0;
   padding: clamp(12px, 1.45vw, 21px);
   border: 1px solid #e6c98624;
   border-radius: 13px;
   background: #101a2b42;
   backdrop-filter: blur(4px);
+  text-align: center;
   text-shadow: 0 1px 8px #03060c;
 }
 .hero-step-number {
+  display: grid;
+  place-items: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  border: 1px solid #e6c98640;
+  border-radius: 50%;
   color: var(--gold);
-  font-size: .875rem;
+  font-size: .8125rem;
   font-weight: 750;
   line-height: 1;
 }
 .hero-step strong {
   display: block;
-  font-size: .95rem;
+  font-size: clamp(.95rem, 1.25vw, 1.063rem);
   font-weight: 800;
   line-height: 1.28;
+  text-wrap: balance;
 }
+.hero-step a {
+  color: var(--gold-bright);
+  text-decoration: underline;
+  text-decoration-color: #e6c9868c;
+  text-underline-offset: .2em;
+}
+.hero-step a:hover { text-decoration-color: currentColor; }
 .hero-step p {
-  margin-top: 3px;
+  margin-top: 6px;
   color: var(--muted);
-  font-size: .83rem;
-  line-height: 1.38;
+  font-size: .875rem;
+  line-height: 1.45;
 }
 
 .offer { padding-block: clamp(38px, 6vw, 80px); }
@@ -895,6 +911,9 @@ a, button { -webkit-tap-highlight-color: transparent; }
     grid-template-areas: "steps steps" "experience benefits" "route route";
   }
   .hero-route { width: min(100%, 34rem); justify-self: center; }
+}
+@media (max-width: 1000px) {
+  .hero-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 780px) {
   .hero-grid { grid-template-columns: minmax(0, 1fr); min-height: 0; }
