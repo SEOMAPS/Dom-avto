@@ -278,6 +278,7 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .hero-grid {
   position: relative;
   isolation: isolate;
+  z-index: 1;
   display: grid;
   grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
   min-height: clamp(460px, 66svh, 620px);
@@ -798,6 +799,7 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .phone-list {
   --phone-row-height: 44px;
   --phone-number-space: 10rem;
+  position: relative;
   padding: 0;
   list-style: none;
   font-size: .875rem;
@@ -829,8 +831,23 @@ a, button { -webkit-tap-highlight-color: transparent; }
   border-bottom: 1.5px solid var(--gold);
   transform: rotate(-45deg);
 }
+.phone-list details[open] summary { color: var(--gold-bright); }
 .phone-list details[open] summary::before { transform: rotate(45deg); }
-.phone-list details p { padding: 0 0 12px 16px; color: var(--muted); line-height: 1.5; }
+.phone-list details:not([open]) p { display: none; }
+.phone-list details p {
+  position: absolute;
+  z-index: 2;
+  inset-block-start: calc(100% + 8px);
+  inset-inline-start: 0;
+  width: min(100%, 25rem);
+  padding: 10px 13px;
+  border: 1px solid #e6c98640;
+  border-radius: 10px;
+  background: #182436;
+  box-shadow: 0 8px 20px #05091065;
+  color: var(--muted);
+  line-height: 1.5;
+}
 .phone-list a {
   grid-area: 1 / 2;
   align-self: start;
