@@ -799,17 +799,30 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .phone-list {
   --phone-row-height: 44px;
   --phone-number-space: 10rem;
-  position: relative;
+  --manager-panel: #182436;
+  --manager-border: #e6c98640;
   padding: 0;
   list-style: none;
   font-size: .875rem;
 }
 .phone-list li {
+  position: relative;
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   border-top: 1px solid #dfe7f426;
 }
 .phone-list li:last-child { border-bottom: 1px solid #dfe7f426; }
+.phone-list li:has(details[open]) { z-index: 2; isolation: isolate; }
+.phone-list li:has(details[open])::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -1px -8px 0;
+  border: 1px solid var(--manager-border);
+  border-bottom: 0;
+  border-radius: 10px 10px 0 0;
+  background: var(--manager-panel);
+}
 .phone-list details { grid-area: 1 / 1 / 2 / -1; min-width: 0; }
 .phone-list summary {
   display: flex;
@@ -836,14 +849,13 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .phone-list details:not([open]) p { display: none; }
 .phone-list details p {
   position: absolute;
-  z-index: 2;
-  inset-block-start: calc(100% + 8px);
-  inset-inline-start: 0;
-  width: min(100%, 25rem);
+  inset-block-start: 100%;
+  inset-inline: -8px;
   padding: 10px 13px;
-  border: 1px solid #e6c98640;
-  border-radius: 10px;
-  background: #182436;
+  border: 1px solid var(--manager-border);
+  border-top-color: #e6c98624;
+  border-radius: 0 0 10px 10px;
+  background: var(--manager-panel);
   box-shadow: 0 8px 20px #05091065;
   color: var(--muted);
   line-height: 1.5;
