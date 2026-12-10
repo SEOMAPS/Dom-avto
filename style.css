@@ -303,18 +303,6 @@ a, button { -webkit-tap-highlight-color: transparent; }
   object-fit: cover;
   object-position: 40% center;
 }
-.hero-glow {
-  display: none;
-  position: absolute;
-  z-index: 1;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-}
-@media (any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .hero-glow { display: block; }
-}
 .hero-grid::after {
   content: "";
   position: absolute;
@@ -326,10 +314,10 @@ a, button { -webkit-tap-highlight-color: transparent; }
 }
 .hero-details {
   display: grid;
-  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
-  grid-template-areas: "summary route";
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.05fr) minmax(0, 1.3fr);
+  grid-template-areas: "steps steps steps" "experience benefits route";
   align-items: center;
-  gap: 24px clamp(24px, 4vw, 54px);
+  gap: clamp(22px, 2.8vw, 38px) clamp(18px, 2.4vw, 34px);
   margin-top: clamp(28px, 4vw, 50px);
 }
 .hero-route {
@@ -386,17 +374,21 @@ a, button { -webkit-tap-highlight-color: transparent; }
   text-shadow: none;
 }
 .hero-action .button:hover { background: #f5dca0; border-color: #f5dca0; }
-.hero-summary {
-  grid-area: summary;
-  display: grid;
-  gap: clamp(10px, 1.6vw, 17px);
+.hero-experience { grid-area: experience; }
+.hero-experience-title {
+  font-size: clamp(1.4rem, 2.1vw, 2rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -.035em;
 }
+.hero-experience-title strong { color: var(--gold-bright); white-space: nowrap; }
+.hero-experience-copy { max-width: 32ch; margin-top: 9px; color: var(--muted); font-size: .9375rem; }
+.hero-experience .button { min-height: 44px; margin-top: 16px; }
 .hero-benefits {
+  grid-area: benefits;
   display: grid;
-  grid-auto-rows: 1fr;
-  align-items: stretch;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(6px, 1.6vw, 13px);
+  gap: clamp(6px, 1.2vw, 12px);
   width: min(100%, 23rem);
   margin-inline: auto;
   padding: 0;
@@ -410,7 +402,7 @@ a, button { -webkit-tap-highlight-color: transparent; }
   gap: clamp(3px, .55vw, 6px);
   aspect-ratio: 1;
   min-width: 0;
-  padding: clamp(5px, 1.2vw, 11px);
+  padding: clamp(7px, .8vw, 11px);
   border: 1px solid #e6c98636;
   border-radius: clamp(10px, 1.2vw, 15px);
   background: #101a2b75;
@@ -424,34 +416,34 @@ a, button { -webkit-tap-highlight-color: transparent; }
   line-height: 1;
 }
 .hero-benefit strong {
-  font-size: clamp(.75rem, 1.45vw, .92rem);
+  font-size: clamp(.75rem, 1.16vw, .9rem);
   line-height: 1.18;
   text-wrap: balance;
 }
 .hero-steps {
+  grid-area: steps;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 10px;
+  gap: clamp(9px, 1.4vw, 20px);
   padding: 0;
   list-style: none;
 }
 .hero-step {
   display: grid;
-  grid-template-columns: 1.25rem minmax(0, 1fr) 1.25rem;
-  align-items: center;
-  column-gap: 7px;
+  grid-template-columns: 1rem minmax(0, 1fr);
+  align-items: start;
+  column-gap: clamp(8px, 1.1vw, 16px);
   min-width: 0;
-  padding: 10px 12px;
+  padding: clamp(12px, 1.45vw, 21px);
   border: 1px solid #e6c98624;
   border-radius: 13px;
   background: #101a2b42;
   backdrop-filter: blur(4px);
-  text-align: center;
   text-shadow: 0 1px 8px #03060c;
 }
 .hero-step-number {
   color: var(--gold);
-  font-size: .77rem;
+  font-size: .875rem;
   font-weight: 750;
   line-height: 1;
 }
@@ -814,7 +806,6 @@ a, button { -webkit-tap-highlight-color: transparent; }
   .header-contact { display: none; }
   .menu-inner { inset-inline: 0; margin-inline: auto; }
   .road-backdrop::after { background: linear-gradient(0deg, #080e1baa 5%, #080e1b67 54%, #080e1b1a 94%); }
-  .hero-step { padding: 9px 11px; }
   .offer-grid, .split, .about-grid, .contact-grid { grid-template-columns: 1fr; }
   .offer-copy { padding: 20px 0 12px; }
   .offer-copy p:not(.eyebrow) { margin: 13px 0 19px; font-size: 1rem; }
@@ -831,21 +822,31 @@ a, button { -webkit-tap-highlight-color: transparent; }
   .mobile-action { display: block; position: fixed; z-index: 6; bottom: 0; inset-inline: 0; padding: 8px var(--gutter) calc(8px + env(safe-area-inset-bottom)); background: #080e18eb; border-top: 1px solid var(--line); backdrop-filter: blur(12px); }
   .mobile-action .button { width: 100%; }
 }
+@media (max-width: 1100px) {
+  .hero-details {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: "steps steps" "experience benefits" "route route";
+  }
+  .hero-route { width: min(100%, 34rem); justify-self: center; }
+}
 @media (max-width: 780px) {
-  .hero-grid, .hero-details { grid-template-columns: minmax(0, 1fr); }
-  .hero-grid { min-height: 0; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr); min-height: 0; }
   .hero-copy { padding: clamp(16px, 5.3vw, 34px); }
   .hero h1 { font-size: clamp(1.95rem, 8.2vw, 3.8rem); }
   .hero-description { margin-top: 14px; }
   .hero-action { margin-top: 19px; }
   .hero-action .button { width: 100%; }
   .hero-photo { aspect-ratio: 1.65; }
-  .hero-details { grid-template-areas: "summary" "route"; justify-items: center; }
-  .hero-route { width: min(100%, 27rem); }
+}
+@media (max-width: 600px) {
+  .hero-details {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "steps" "experience" "benefits" "route";
+  }
+  .hero-steps { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 560px) {
   .steps, .advantage-grid { grid-template-columns: 1fr; }
-  .hero-steps { grid-template-columns: 1fr; gap: 7px; }
   .steps img { aspect-ratio: 1.72; }
   .case .button { width: 100%; }
 }
