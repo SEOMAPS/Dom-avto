@@ -278,15 +278,13 @@ a, button { -webkit-tap-highlight-color: transparent; }
   display: grid;
   grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
   min-height: clamp(460px, 66svh, 620px);
-  overflow: hidden;
-  border: 1px solid #e6c98633;
-  border-radius: var(--radius);
   background: linear-gradient(145deg, #1a2535, #111b29 68%);
 }
 .hero-copy {
   align-self: center;
   min-width: 0;
-  padding: clamp(24px, 4vw, 62px);
+  padding-block: clamp(24px, 4vw, 62px);
+  padding-inline: max(var(--gutter), calc((100vw - 1380px) / 2)) clamp(24px, 4vw, 62px);
 }
 .hero-photo { position: relative; min-width: 0; background: #182537; }
 .hero-photo img {
