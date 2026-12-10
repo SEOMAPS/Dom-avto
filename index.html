@@ -9,9 +9,10 @@
   <link rel="canonical" href="https://domavto56.ru/">
   <meta property="og:url" content="https://domavto56.ru/">
   <link rel="icon" type="image/png" sizes="96x96" href="assets/dom-icon.png">
-  <link rel="stylesheet" href="style.css?v=hero-details1">
+  <link rel="stylesheet" href="style.css?v=hero-cars1">
   <script src="navigation.js" defer></script>
   <script src="app.js" defer></script>
+  <script src="hero-cars.js" defer></script>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Дом Авто">
   <meta property="og:title" content="Авто из Китая | Дом Авто">
@@ -91,13 +92,34 @@
           <div class="hero-action">
             <a class="button button--gold" href="https://t.me/DomAvtoOrenburg">Написать нам</a>
           </div>
-          <div class="phone-directory" id="hero-phones" tabindex="-1">
-            <p class="phone-directory-title" id="hero-phone-title">Позвонить менеджеру</p>
-            <ul class="phone-list" role="list" aria-labelledby="hero-phone-title">
-              <li><a href="tel:+79991099086"><span>Куан</span> <span>+7 (999) 109-90-86</span></a></li>
-              <li><a href="tel:+79501896491"><span>Семен</span> <span>+7 (950) 189-64-91</span></a></li>
-              <li><a href="tel:+79083988883"><span>Александр</span> <span>+7 (908) 398-88-83</span></a></li>
-            </ul>
+          <div class="hero-contact-row">
+            <div class="phone-directory" id="hero-phones" tabindex="-1">
+              <p class="phone-directory-title" id="hero-phone-title">Позвонить менеджеру</p>
+              <ul class="phone-list" role="list" aria-labelledby="hero-phone-title">
+                <li><a href="tel:+79991099086"><span>Куан</span> <span>+7 (999) 109-90-86</span></a></li>
+                <li><a href="tel:+79501896491"><span>Семен</span> <span>+7 (950) 189-64-91</span></a></li>
+                <li><a href="tel:+79083988883"><span>Александр</span> <span>+7 (908) 398-88-83</span></a></li>
+              </ul>
+            </div>
+            <div class="hero-cars">
+              <div class="hero-cars-window" id="hero-cars-window" role="region" aria-label="Модели автомобилей" tabindex="0">
+                <div class="hero-cars-track">
+                  <ul class="hero-cars-list" role="list">
+                    <li><img src="assets/hero-cars/mazda-cx5.webp" alt="" width="384" height="210" decoding="async"><span>Mazda CX-5</span></li>
+                    <li><img src="assets/hero-cars/volkswagen-tharu.webp" alt="" width="384" height="210" decoding="async"><span>Volkswagen Tharu</span></li>
+                    <li><img src="assets/hero-cars/volkswagen-tiguan.webp" alt="" width="384" height="210" decoding="async"><span>Volkswagen Tiguan</span></li>
+                    <li><img src="assets/hero-cars/volkswagen-lamando.webp" alt="" width="384" height="210" decoding="async"><span>Volkswagen Lamando</span></li>
+                    <li><img src="assets/hero-cars/volkswagen-golf.webp" alt="" width="384" height="210" decoding="async"><span>Volkswagen Golf</span></li>
+                    <li><img src="assets/hero-cars/toyota-camry.webp" alt="" width="384" height="210" decoding="async"><span>Toyota Camry</span></li>
+                    <li><img src="assets/hero-cars/kia-k3.webp" alt="" width="384" height="210" decoding="async"><span>Kia K3</span></li>
+                    <li><img src="assets/hero-cars/volkswagen-jetta.webp" alt="" width="384" height="210" decoding="async"><span>Volkswagen Jetta</span></li>
+                    <li><img src="assets/hero-cars/nissan-xtrail.webp" alt="" width="384" height="210" decoding="async"><span>Nissan X-Trail</span></li>
+                    <li><img src="assets/hero-cars/nissan-qashqai.webp" alt="" width="384" height="210" decoding="async"><span>Nissan Qashqai</span></li>
+                  </ul>
+                </div>
+              </div>
+              <button class="hero-cars-toggle" type="button" aria-controls="hero-cars-window" aria-label="Приостановить ленту автомобилей" hidden></button>
+            </div>
           </div>
         </div>
         <figure class="hero-photo">
