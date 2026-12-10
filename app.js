@@ -271,3 +271,21 @@ if (countryChoices.length) {
 for (const carousel of document.querySelectorAll('.carousel')) {
   if (!carousel.closest('.country-panel')) initializeCarousel(carousel);
 }
+
+const managerList = document.querySelector('.phone-list');
+if (managerList) {
+  function closeManagerOnOutsideInteraction(event) {
+    const openManager = managerList.querySelector('details[open]');
+    if (openManager && !openManager.parentElement.contains(event.target)) openManager.open = false;
+  }
+
+  document.addEventListener('pointerdown', closeManagerOnOutsideInteraction);
+  document.addEventListener('focusin', closeManagerOnOutsideInteraction);
+  managerList.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    const openManager = managerList.querySelector('details[open]');
+    if (!openManager) return;
+    openManager.open = false;
+    openManager.querySelector('summary').focus();
+  });
+}
