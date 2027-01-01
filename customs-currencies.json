@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
-  "verifiedFor": "2027-01-01",
-  "source": "https://www.cbr.ru/scripts/XML_daily.asp?date_req=01%2F01%2F2027",
+  "verifiedFor": "2027-01-02",
+  "source": "https://www.cbr.ru/scripts/XML_daily.asp?date_req=02%2F01%2F2027",
   "rates": {
     "AED": {
       "value": "22.6012",
